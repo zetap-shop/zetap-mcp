@@ -1,6 +1,6 @@
 # zetap plugin for Claude and Grok Build
 
-zetap is a platform for food creators: a recipe site behind the bio link and auto-replies that answer Instagram comments, Instagram DMs and messages to a Telegram bot. This repository holds the zetap plugin: it connects your agent to the zetap MCP server at https://mcp.zetap.shop/mcp and adds five skills: recipe-site, recipes, auto-replies, instagram-insights and answer-customers.
+zetap is a platform for food creators: a recipe site behind the bio link and auto-replies that answer Instagram comments, Instagram DMs and messages to a Telegram bot. This repository holds the zetap plugin: it connects your agent to the zetap MCP server at https://mcp.zetap.shop/mcp and adds four skills: recipes, auto-replies, instagram-insights and answer-customers.
 
 ## Install
 

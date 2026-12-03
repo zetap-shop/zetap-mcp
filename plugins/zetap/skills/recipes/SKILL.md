@@ -1,9 +1,15 @@
 ---
 name: recipes
-description: "Adds, edits and publishes recipes and articles on a zetap recipe site: turns the creator's notes into a recipe with ingredients and steps, fixes a recipe that is already there, adds photos, and publishes the changes. Use when the user wants to add a recipe, change ingredients or steps, add a photo, publish an edit, or write an article or a checklist for their site."
+description: "Builds and runs a zetap recipe site: creates the site or picks an existing one, sets the name and bio on its page, turns the creator's notes into recipes with ingredients and steps, fixes recipes, adds photos, publishes changes and writes articles. Use when the user wants a recipe site or a page behind the bio link, a second site in another language, or wants to add, change, illustrate or publish a recipe or write an article or a checklist."
 ---
 
-# Recipes and articles
+# Recipe site, recipes and articles
+
+## The site
+
+1. `list_sites`. If the user already has a site, work with it and pass its siteId from then on. Create a new one only when the user wants a separate site, for example one in another language: ask for the name people should see and the language (Russian or English), then `site_create` and keep the siteId it returns.
+2. The page: draft one or two sentences about what the creator cooks and for whom, in the language of the site. Show the name and the bio and wait for a yes, then `page_update` with `displayName` and `bio` in one call.
+3. `kb_list_articles` shows what is already on the site.
 
 ## Add a recipe
 
