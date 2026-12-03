@@ -1,0 +1,18 @@
+{
+  "name": "zetap",
+  "owner": {
+    "name": "zetap",
+    "email": "support@zetap.shop"
+  },
+  "metadata": {
+    "description": "The zetap plugin: connects your agent to the zetap MCP server and adds skills for food creators.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "zetap",
+      "source": "./plugins/zetap",
+      "description": "Run a zetap recipe site: build and update recipes, set up auto-replies in Instagram and Telegram, and read your Instagram stats."
+    }
+  ]
+}

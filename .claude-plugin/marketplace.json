@@ -1,0 +1,25 @@
+{
+  "name": "zetap",
+  "description": "The zetap plugin for Claude: connects Claude to the zetap MCP server and adds skills for food creators.",
+  "owner": {
+    "name": "zetap",
+    "email": "support@zetap.shop",
+    "url": "https://zetap.shop"
+  },
+  "plugins": [
+    {
+      "name": "zetap",
+      "source": "./plugins/zetap",
+      "description": "Run a zetap recipe site from Claude: build and update recipes, set up auto-replies in Instagram and Telegram, and read your Instagram stats.",
+      "category": "productivity",
+      "tags": [
+        "mcp",
+        "recipes",
+        "creators",
+        "instagram",
+        "telegram",
+        "auto-replies"
+      ]
+    }
+  ]
+}
