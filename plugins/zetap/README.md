@@ -19,7 +19,7 @@ zetap is a platform for food creators: a recipe site behind the bio link and aut
 In Claude Code:
 
 ```
-/plugin marketplace add zetap-shop/connectors
+/plugin marketplace add zetap-shop/zetap-mcp
 /plugin install zetap@zetap
 ```
 

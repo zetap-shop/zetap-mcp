@@ -8,7 +8,7 @@
     "email": "support@zetap.shop"
   },
   "homepage": "https://zetap.shop/claude",
-  "repository": "https://github.com/zetap-shop/connectors",
+  "repository": "https://github.com/zetap-shop/zetap-mcp",
   "license": "MIT",
   "keywords": [
     "zetap",
